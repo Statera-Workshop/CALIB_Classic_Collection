@@ -1,0 +1,12 @@
+{
+ "algorithm": "hand_eye_tsai",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "translation error (mm)",
+ "value": 0.279460079005702,
+ "reference": 20.0,
+ "better": "lower",
+ "passed": true,
+ "notes": "6 simulated set-ups with 15 rendered views, rotation error 0.019 deg; reference: mounting guess, 20 mm off",
+ "runtime_s": 49.29
+}

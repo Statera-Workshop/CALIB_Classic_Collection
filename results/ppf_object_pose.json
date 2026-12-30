@@ -1,0 +1,12 @@
+{
+ "algorithm": "ppf_object_pose",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "poses within 1 cm and 5 deg",
+ "value": 1.0,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "15 simulated views of a bracket beside two boxes, median error 0.2 mm; reference: main axes of the object points without clutter",
+ "runtime_s": 8.12
+}

@@ -1,0 +1,4 @@
+algorithm,package,version,quantity,largest_difference,tolerance,result
+hand_eye_tsai,opencv-contrib-python,4.10.0.84,translation (mm),8.18e-02,5e-01,agree
+imu_allan_variance,allantools,2024.6,relative Allan deviation,8.10e-15,1e-08,agree
+marker_apriltag,pupil-apriltags,1.0.4.post11,corner position (px),4.51e-01,1e+00,agree

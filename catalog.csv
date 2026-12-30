@@ -1,0 +1,8 @@
+algorithm,name,type,family,function,sw_nodes,origin,metric,better,value,reference,verdict,seeds_passed,runtime_s,source
+camera_zhang,Camera calibration (Zhang),algorithm,sensor calibration,state_spatial.sensor_alignment_fusion,E02 E03 E05,CALIB_Camera_Zhang (OpenCV),focal length error (%),lower,0.01039,35.2,pass,5/5,43.53,algorithms/camera_zhang.py
+hand_eye_tsai,Hand-eye calibration (Tsai-Lenz),algorithm,sensor calibration,state_spatial.sensor_alignment_fusion,E05 E13,"CALIB_HandEye_TsaiLenz (OpenCV), rewritten in numpy",translation error (mm),lower,0.2795,20,pass,5/5,49.29,algorithms/hand_eye_tsai.py
+imu_allan_variance,IMU Allan variance,algorithm,sensor calibration,state_spatial.state_estimation,E01,CALIB_IMU_AllanVariance,relative error of the angle random walk,lower,0.01073,0.02673,pass,5/5,1.71,algorithms/imu_allan_variance.py
+lidar_camera_plane,LiDAR-camera plane calibration,algorithm,sensor calibration,state_spatial.sensor_alignment_fusion,E02 E03,new,translation error (mm),lower,5.297,136.1,pass,5/5,0.2,algorithms/lidar_camera_plane.py
+marker_apriltag,AprilTag,algorithm,object and marker pose,state_spatial.sensor_alignment_fusion,E02 E05,CALIB_Marker_AprilTag (AprilTag 3 library); here the OpenCV ArUco detector,detection rate with the correct id,higher,0.9333,0.001704,pass,5/5,16.01,algorithms/marker_apriltag.py
+pnp_ransac,PnP with RANSAC,algorithm,object and marker pose,perception.pose_keypoint,E05 E02,new (OpenCV solver),poses within 2 cm and 3 deg,higher,1,0,pass,5/5,0.6,algorithms/pnp_ransac.py
+ppf_object_pose,Point pair features (PPF),algorithm,object and marker pose,perception.pose_keypoint,E05 E11,new,poses within 1 cm and 5 deg,higher,1,0,pass,5/5,8.12,algorithms/ppf_object_pose.py

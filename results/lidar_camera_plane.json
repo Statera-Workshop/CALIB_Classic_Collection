@@ -1,0 +1,12 @@
+{
+ "algorithm": "lidar_camera_plane",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "translation error (mm)",
+ "value": 5.2966153569325956,
+ "reference": 136.141667268302,
+ "better": "lower",
+ "passed": true,
+ "notes": "20 simulated set-ups with 12 board views, 15 mm range noise, rotation error 0.15 deg; reference: both sensors at the same point",
+ "runtime_s": 0.2
+}

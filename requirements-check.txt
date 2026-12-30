@@ -1,0 +1,4 @@
+# only for library_check.py
+allantools
+pupil-apriltags
+opencv-contrib-python<5

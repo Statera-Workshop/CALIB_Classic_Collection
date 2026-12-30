@@ -1,0 +1,12 @@
+{
+ "algorithm": "marker_apriltag",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "detection rate with the correct id",
+ "value": 0.9333333333333333,
+ "reference": 0.0017035775127768314,
+ "better": "higher",
+ "passed": true,
+ "notes": "60 rendered markers at 0.5-6 m, up to 65 deg tilt, 0 wrong ids, median position error 0.8 % of the distance; reference: guessing among 587 ids",
+ "runtime_s": 16.01
+}

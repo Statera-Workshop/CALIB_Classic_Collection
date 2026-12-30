@@ -1,0 +1,5 @@
+algorithm,original_repository,original_metric,original_value,value_with_this_code_same_problems,comparison
+camera_zhang,CALIB_Camera_Zhang,focal length error %,0.0145,0.01244,within 20 %
+hand_eye_tsai,CALIB_HandEye_TsaiLenz,hand-eye translation error mm,0.3647,0.4046,within 20 %
+imu_allan_variance,CALIB_IMU_AllanVariance,angle random walk relative error,0.0107,0.01073,same value
+marker_apriltag,CALIB_Marker_AprilTag,detection rate with the correct id,0.9367,,"not comparable: the original check used AprilTag 3 library, 300 images"

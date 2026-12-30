@@ -1,0 +1,12 @@
+{
+ "algorithm": "camera_zhang",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "focal length error (%)",
+ "value": 0.010386052895374384,
+ "reference": 35.20337088001485,
+ "better": "lower",
+ "passed": true,
+ "notes": "3 simulated cameras, 15 rendered views each, error on held-out views 0.024 px; reference: focal length = image width",
+ "runtime_s": 43.53
+}

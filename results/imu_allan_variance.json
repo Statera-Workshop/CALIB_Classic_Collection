@@ -1,0 +1,12 @@
+{
+ "algorithm": "imu_allan_variance",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "relative error of the angle random walk",
+ "value": 0.010734092264844041,
+ "reference": 0.026733551165931502,
+ "better": "lower",
+ "passed": true,
+ "notes": "20 simulated gyros, 1 h at 100 Hz, bias random walk error 0.16; reference: plain standard deviation",
+ "runtime_s": 1.71
+}

@@ -1,0 +1,12 @@
+{
+ "algorithm": "pnp_ransac",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "poses within 2 cm and 3 deg",
+ "value": 1.0,
+ "reference": 0.0,
+ "better": "higher",
+ "passed": true,
+ "notes": "100 simulated objects, 40 % wrong matches, median error 1.5 mm; reference: PnP on all matches",
+ "runtime_s": 0.6
+}
